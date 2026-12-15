@@ -28,7 +28,15 @@
 
 ## 安装
 
-在 DeepSeek Harness 的插件管理里安装本目录，安装 / 启用后刷新一下页面即可在「＋」菜单看到「截图上传」。
+在 DeepSeek Harness 中安装（以 web profile 为例）：
+
+```bash
+npx @deepseek-ai/dsh plugin --profile web add github:xjh4125-wq/dsh-screenshot-upload
+```
+
+安装完成后重启或刷新 DSH，在输入框「＋」菜单里即可看到「截图上传」。
+
+也可以克隆本仓库后，在 DSH 的「插件」页面点「＋ 添加插件」选择本地目录安装。
 
 ## 许可
 
