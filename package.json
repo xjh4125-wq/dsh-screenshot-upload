@@ -1,0 +1,30 @@
+{
+  "name": "@local/screenshot-upload",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "在输入框「+」菜单里增加「截图上传」：框选屏幕任意区域，直接作为图片添加到草稿",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

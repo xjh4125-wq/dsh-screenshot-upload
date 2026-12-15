@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Screenshot Upload",
+    "description": "Adds Screenshot Upload to the composer + menu: invoke the system snipping tool and attach the captured image automatically."
+  }
+}

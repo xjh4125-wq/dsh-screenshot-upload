@@ -1,0 +1,3 @@
+- insert:
+    - id: screenshot-upload
+      name: '@local/screenshot-upload'
